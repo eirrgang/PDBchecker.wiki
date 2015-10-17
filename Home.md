@@ -32,7 +32,6 @@ Atom Types Table:
 # 6 = Polar Mixt
 #
 #
-```
 ALA-1HB: 1
 ALA-2HB: 1
 ALA-3HB: 1
@@ -496,5 +495,4 @@ VAL-O: 4
 WAT-O: 6
 WAT-H1: 6
 WAT-H2: 6
-
-
+```
