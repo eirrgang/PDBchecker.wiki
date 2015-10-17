@@ -16,13 +16,13 @@ load in MDAnalysis
 
 Task 2:
 perform checks
-steric clash := all vs. all closer than 1.0A
-apolar clash := apolar vs. all closer than 2.9A
-polar clash := polor donor vs polor donor closer than 3.1A or polor acceptor vs. polar acceptor closer than 3.1A
-ionic clash := ionic pos vs. ionic pos closer than 3.5 or ionic neg vs. ionic neg closer than 3.5
+  * steric clash := all vs. all closer than 1.0A
+  * apolar clash := apolar vs. all closer than 2.9A
+  * polar clash := polor donor vs polor donor closer than 3.1A or polor acceptor vs. polar acceptor closer than 3.1A
+  * ionic clash := ionic pos vs. ionic pos closer than 3.5 or ionic neg vs. ionic neg closer than 3.5
 
 Atom Types Table:
-#
+```#
 # Categories:
 # 1 = Apolar
 # 2 = Polar Donnor
@@ -32,6 +32,7 @@ Atom Types Table:
 # 6 = Polar Mixt
 #
 #
+```
 ALA-1HB: 1
 ALA-2HB: 1
 ALA-3HB: 1
